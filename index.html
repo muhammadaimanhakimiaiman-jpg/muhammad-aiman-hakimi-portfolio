@@ -22,23 +22,21 @@
                         display: ['Plus Jakarta Sans', 'sans-serif'],
                     },
                     colors: {
-                        forest: {
-                            DEFAULT: '#0A2C25',
-                            light: '#13473C',
-                            dark: '#061B17',
+                        navy: {
+                            DEFAULT: '#142B4A',
+                            light: '#1E3D66',
+                            dark: '#0D1D33',
                         },
                         gold: {
-                            DEFAULT: '#DCC3A9',
-                            light: '#EFE2D3',
-                            dark: '#BFA080',
+                            DEFAULT: '#C5A45D',
+                            light: '#F4ECE0',
+                            dark: '#A68642',
                         },
-                        crimson: {
-                            DEFAULT: '#9E1B32',
-                            light: '#FDF2F4',
+                        ice: {
+                            DEFAULT: '#EAF0F6',
                         },
-                        amberwarm: {
-                            DEFAULT: '#F4B942',
-                            light: '#FEF9EC',
+                        charcoal: {
+                            DEFAULT: '#333333',
                         }
                     }
                 }
@@ -48,56 +46,63 @@
 
     <style>
         ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: #F8F9FA; }
-        ::-webkit-scrollbar-thumb { background: #0A2C25; border-radius: 9999px; }
+        ::-webkit-scrollbar-track { background: #EAF0F6; }
+        ::-webkit-scrollbar-thumb { background: #142B4A; border-radius: 9999px; }
         @media print {
             .no-print { display: none !important; }
             body { background: #FFFFFF !important; }
             section { break-inside: avoid; }
+            body.printing-resume main > section:not(#resume) {
+                display: none !important;
+            }
+            body.printing-resume main {
+                padding: 0 !important;
+            }
         }
     </style>
 </head>
-<body class="bg-[#F8F9FA] text-slate-800 antialiased selection:bg-forest selection:text-gold">
+<body class="bg-ice text-charcoal antialiased selection:bg-navy selection:text-gold">
 
     <!-- Sticky Navigation Bar -->
-    <header class="sticky top-0 z-50 bg-forest/95 backdrop-blur-md text-white border-b border-white/10 shadow-lg no-print">
+    <header class="sticky top-0 z-50 bg-navy/95 backdrop-blur-md text-white border-b border-white/10 shadow-lg no-print">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16">
                 <a href="#top" class="flex items-center space-x-3 group">
-                    <div class="w-9 h-9 rounded-xl bg-gold text-forest font-display font-extrabold flex items-center justify-center text-sm tracking-tight group-hover:scale-105 transition-transform">
+                    <div class="w-9 h-9 rounded-xl bg-gold text-navy font-display font-extrabold flex items-center justify-center text-sm tracking-tight group-hover:scale-105 transition-transform">
                         AH
                     </div>
                     <div class="hidden sm:block">
                         <p class="font-display font-bold text-sm tracking-wide text-white leading-none">AIMAN HAKIMI</p>
-                        <p class="text-[11px] text-gold/80 font-medium mt-0.5">UUM • Matric 308139</p>
+                        <p class="text-[11px] text-gold font-medium mt-0.5">UUM • Matric 308139</p>
                     </div>
                 </a>
 
-                <nav class="hidden lg:flex items-center space-x-1 text-xs font-medium">
-                    <a href="#intro" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">01. Intro</a>
-                    <a href="#know-myself" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">02. Know Myself</a>
-                    <a href="#assessments" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">03. RIASEC & VARK</a>
-                    <a href="#theory" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">04. Theory</a>
-                    <a href="#application" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">05. SCE Profile</a>
-                    <a href="#career-decision" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">06. Career Goals</a>
-                    <a href="#qualifications" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">07. Skills</a>
-                    <a href="#action-plan" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">08. Action Plan</a>
-                    <a href="#reflection" class="px-3 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">09. Reflection</a>
+                <nav class="hidden xl:flex items-center space-x-1 text-xs font-medium">
+                    <a href="#intro" class="px-2.5 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">01. Intro</a>
+                    <a href="#know-myself" class="px-2.5 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">02. Know Myself</a>
+                    <a href="#assessments" class="px-2.5 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">03. RIASEC & VARK</a>
+                    <a href="#theory" class="px-2.5 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">04. Theory</a>
+                    <a href="#application" class="px-2.5 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">05. SCE Profile</a>
+                    <a href="#career-decision" class="px-2.5 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">06. Career Goals</a>
+                    <a href="#qualifications" class="px-2.5 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">07. Skills</a>
+                    <a href="#action-plan" class="px-2.5 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">08. Action Plan</a>
+                    <a href="#reflection" class="px-2.5 py-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/5 transition">09. Reflection</a>
+                    <a href="#resume" class="px-3 py-2 rounded-lg bg-gold/20 text-gold border border-gold/40 hover:bg-gold hover:text-navy font-semibold transition">10. Resume</a>
                 </nav>
 
                 <div class="flex items-center space-x-2">
-                    <button onclick="window.print()" class="inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-forest font-semibold text-xs px-3.5 py-2 rounded-xl shadow-sm transition cursor-pointer">
+                    <button type="button" onclick="window.print()" class="inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-navy font-semibold text-xs px-3.5 py-2 rounded-xl shadow-sm transition cursor-pointer">
                         <i data-lucide="printer" class="w-3.5 h-3.5"></i>
                         <span>Print / Save PDF</span>
                     </button>
-                    <button id="mobile-menu-btn" aria-label="Toggle Navigation" class="lg:hidden p-2 rounded-xl text-gold hover:bg-white/10 transition">
+                    <button id="mobile-menu-btn" aria-label="Toggle Navigation" class="xl:hidden p-2 rounded-xl text-gold hover:bg-white/10 transition">
                         <i data-lucide="menu" class="w-5 h-5"></i>
                     </button>
                 </div>
             </div>
         </div>
 
-        <div id="mobile-menu" class="hidden lg:hidden bg-forest-dark border-t border-white/10 px-4 pt-2 pb-4 space-y-1 text-sm">
+        <div id="mobile-menu" class="hidden xl:hidden bg-navy-dark border-t border-white/10 px-4 pt-2 pb-4 space-y-1 text-sm">
             <a href="#intro" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-white/10 hover:text-gold">01. Introduction</a>
             <a href="#know-myself" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-white/10 hover:text-gold">02. Know Myself</a>
             <a href="#assessments" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-white/10 hover:text-gold">03. Assessment Results (RIASEC & VARK)</a>
@@ -107,19 +112,20 @@
             <a href="#qualifications" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-white/10 hover:text-gold">07. Skills & Qualifications Required</a>
             <a href="#action-plan" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-white/10 hover:text-gold">08. Career Action Plan & Alternative Pathway</a>
             <a href="#reflection" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-white/10 hover:text-gold">09. Reflection, Conclusion & References</a>
+            <a href="#resume" class="mobile-nav-link block px-3 py-2 rounded-lg text-gold font-semibold hover:bg-white/10">10. My Resume / CV</a>
         </div>
     </header>
 
     <!-- HERO SECTION -->
-    <section id="top" class="relative bg-forest text-white overflow-hidden">
-        <div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(#DCC3A9 1px, transparent 1px); background-size: 28px 28px;"></div>
-        <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-gold/10 blur-3xl pointer-events-none"></div>
+    <section id="top" class="relative bg-navy text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(#C5A45D 1px, transparent 1px); background-size: 28px 28px;"></div>
+        <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-gold/15 blur-3xl pointer-events-none"></div>
 
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
                 
                 <div class="lg:col-span-8 space-y-6">
-                    <div class="inline-flex flex-wrap items-center gap-2 bg-white/10 border border-gold/30 rounded-full px-4 py-1.5 text-xs font-medium text-gold">
+                    <div class="inline-flex flex-wrap items-center gap-2 bg-white/10 border border-gold/40 rounded-full px-4 py-1.5 text-xs font-medium text-gold">
                         <i data-lucide="graduation-cap" class="w-4 h-4"></i>
                         <span>Universiti Utara Malaysia (UUM) • GMGMK3063 Career Management</span>
                     </div>
@@ -127,47 +133,47 @@
                     <div class="space-y-3">
                         <p class="text-gold font-semibold tracking-wider uppercase text-xs sm:text-sm">My Career Management & Resume Portfolio</p>
                         <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
-                            MUHAMMAD AIMAN HAKIMI <span class="text-gold block sm:inline">BIN KAMARUZAMAN</span>
+                            MUHAMMAD AIMAN HAKIMI <span class="text-white block sm:inline">BIN KAMARUZAMAN</span>
                         </h1>
-                        <p class="text-slate-300 text-base sm:text-lg font-medium">
+                        <p class="text-slate-200 text-base sm:text-lg font-medium">
                             Third-Year Bachelor of Public Management (Honours) Student • Matric No: <span class="text-white font-semibold">308139</span>
                         </p>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-                        <div class="bg-white/5 border border-white/10 rounded-2xl p-3.5">
-                            <p class="text-[11px] uppercase tracking-wider text-gold/80 font-semibold">Prepared By</p>
+                        <div class="bg-white/5 border border-white/15 rounded-2xl p-3.5">
+                            <p class="text-[11px] uppercase tracking-wider text-gold font-semibold">Prepared By</p>
                             <p class="text-sm font-medium text-white mt-0.5">Muhammad Aiman Hakimi Bin Kamaruzaman (308139)</p>
                         </div>
-                        <div class="bg-white/5 border border-white/10 rounded-2xl p-3.5">
-                            <p class="text-[11px] uppercase tracking-wider text-gold/80 font-semibold">Prepared For</p>
+                        <div class="bg-white/5 border border-white/15 rounded-2xl p-3.5">
+                            <p class="text-[11px] uppercase tracking-wider text-gold font-semibold">Prepared For</p>
                             <p class="text-sm font-medium text-white mt-0.5">Prof. Madya Dr. Abd. Rahim Bin Romle</p>
                         </div>
                     </div>
 
                     <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
-                        <div class="bg-forest-light/80 border border-gold/25 rounded-2xl p-3.5">
+                        <div class="bg-navy-light/90 border border-gold/30 rounded-2xl p-3.5">
                             <div class="flex items-center gap-1.5 text-gold text-xs font-semibold">
                                 <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
                                 <span>Primary Goal</span>
                             </div>
                             <p class="text-white font-bold text-sm sm:text-base mt-1">Teacher</p>
                         </div>
-                        <div class="bg-forest-light/80 border border-gold/25 rounded-2xl p-3.5">
+                        <div class="bg-navy-light/90 border border-gold/30 rounded-2xl p-3.5">
                             <div class="flex items-center gap-1.5 text-gold text-xs font-semibold">
                                 <i data-lucide="shield" class="w-3.5 h-3.5"></i>
                                 <span>Alternative Goal</span>
                             </div>
                             <p class="text-white font-bold text-sm sm:text-base mt-1">Military Officer</p>
                         </div>
-                        <div class="bg-forest-light/80 border border-gold/25 rounded-2xl p-3.5">
+                        <div class="bg-navy-light/90 border border-gold/30 rounded-2xl p-3.5">
                             <div class="flex items-center gap-1.5 text-gold text-xs font-semibold">
                                 <i data-lucide="compass" class="w-3.5 h-3.5"></i>
                                 <span>Dominant RIASEC</span>
                             </div>
                             <p class="text-white font-bold text-sm sm:text-base mt-1">SCE Profile</p>
                         </div>
-                        <div class="bg-forest-light/80 border border-gold/25 rounded-2xl p-3.5">
+                        <div class="bg-navy-light/90 border border-gold/30 rounded-2xl p-3.5">
                             <div class="flex items-center gap-1.5 text-gold text-xs font-semibold">
                                 <i data-lucide="activity" class="w-3.5 h-3.5"></i>
                                 <span>Learning Style</span>
@@ -177,14 +183,14 @@
                     </div>
                 </div>
 
-                <!-- Right Column: Embedded Formal Portrait (formal.jpg) -->
+                <!-- Right Column: Formal Portrait -->
                 <div class="lg:col-span-4 flex justify-center">
-                    <div class="w-full max-w-xs bg-white rounded-3xl p-4 shadow-2xl border-2 border-gold/40 text-slate-800">
-                        <div class="relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-slate-100">
+                    <div class="w-full max-w-xs bg-white rounded-3xl p-4 shadow-2xl border-2 border-gold text-charcoal">
+                        <div class="relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-ice">
                             <img src="GAMBAR MATRIK FORMAL.jpeg" alt="Muhammad Aiman Hakimi Formal Portrait" class="w-full h-full object-cover">
                         </div>
                         <div class="mt-3 text-center">
-                            <p class="text-xs font-bold text-forest">Muhammad Aiman Hakimi</p>
+                            <p class="text-xs font-bold text-navy">Muhammad Aiman Hakimi</p>
                             <p class="text-[11px] text-slate-500">Bachelor of Public Management (Hons) • UUM</p>
                         </div>
                     </div>
@@ -199,45 +205,45 @@
 
         <!-- SECTION 01: INTRODUCTION -->
         <section id="intro" class="scroll-mt-24">
-            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-slate-200/80">
-                <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 pb-5 mb-6">
+            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-navy/10">
+                <div class="flex flex-wrap items-center justify-between gap-4 border-b border-ice pb-5 mb-6">
                     <div class="flex items-center gap-3.5">
-                        <span class="w-11 h-11 rounded-2xl bg-crimson text-white font-display font-extrabold flex items-center justify-center text-base shadow-sm">01</span>
+                        <span class="w-11 h-11 rounded-2xl bg-navy text-gold font-display font-extrabold flex items-center justify-center text-base shadow-sm">01</span>
                         <div>
-                            <p class="text-xs font-bold uppercase tracking-wider text-crimson">Section Overview</p>
-                            <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest">Introduction</h2>
+                            <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Section Overview</p>
+                            <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Introduction</h2>
                         </div>
                     </div>
-                    <span class="text-xs font-semibold bg-gold-light text-forest px-3.5 py-1.5 rounded-full">Page 01 • Portfolio Overview</span>
+                    <span class="text-xs font-semibold bg-gold-light text-navy px-3.5 py-1.5 rounded-full">Page 01 • Portfolio Overview</span>
                 </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                    <div class="bg-[#F8F9FA] rounded-2xl p-6 border border-slate-200/60">
-                        <div class="w-10 h-10 rounded-xl bg-forest text-gold flex items-center justify-center mb-4">
+                    <div class="bg-ice rounded-2xl p-6 border border-navy/5">
+                        <div class="w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center mb-4">
                             <i data-lucide="target" class="w-5 h-5"></i>
                         </div>
-                        <h3 class="font-display font-bold text-lg text-forest mb-2">Career Vision & Academic Standing</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
+                        <h3 class="font-display font-bold text-lg text-navy mb-2">Career Vision & Academic Standing</h3>
+                        <p class="text-sm text-charcoal leading-relaxed">
                             Career management helps individuals understand themselves and plan their future careers effectively. As a <strong>third-year Bachelor of Public Management (Honours)</strong> student at <strong>Universiti Utara Malaysia (UUM)</strong>, my main career goal is to become a <strong>Teacher</strong>, alongside an alternative career path as a <strong>Military Officer</strong>.
                         </p>
                     </div>
 
-                    <div class="bg-[#F8F9FA] rounded-2xl p-6 border border-slate-200/60">
-                        <div class="w-10 h-10 rounded-xl bg-crimson text-white flex items-center justify-center mb-4">
+                    <div class="bg-ice rounded-2xl p-6 border border-navy/5">
+                        <div class="w-10 h-10 rounded-xl bg-gold text-navy flex items-center justify-center mb-4">
                             <i data-lucide="layers" class="w-5 h-5"></i>
                         </div>
-                        <h3 class="font-display font-bold text-lg text-forest mb-2">Assessment Framework (SCE)</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
+                        <h3 class="font-display font-bold text-lg text-navy mb-2">Assessment Framework (SCE)</h3>
+                        <p class="text-sm text-charcoal leading-relaxed">
                             This portfolio evaluates my career path using the <strong>VARK Learning Model</strong> and <strong>Holland's RIASEC Career Theory</strong>. According to the RIASEC test results, my dominant personality type is <strong>Social – Conventional – Enterprising (SCE)</strong>.
                         </p>
                     </div>
 
-                    <div class="bg-[#F8F9FA] rounded-2xl p-6 border border-slate-200/60">
-                        <div class="w-10 h-10 rounded-xl bg-amberwarm text-forest flex items-center justify-center mb-4">
+                    <div class="bg-ice rounded-2xl p-6 border border-navy/5">
+                        <div class="w-10 h-10 rounded-xl bg-navy-light text-gold flex items-center justify-center mb-4">
                             <i data-lucide="award" class="w-5 h-5"></i>
                         </div>
-                        <h3 class="font-display font-bold text-lg text-forest mb-2">Core Strengths & Objectives</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
+                        <h3 class="font-display font-bold text-lg text-navy mb-2">Core Strengths & Objectives</h3>
+                        <p class="text-sm text-charcoal leading-relaxed">
                             My SCE profile reveals a strong passion for assisting and directing others, working in an organised manner, and leading with sound decision-making. Personal strengths, developmental skills, and structured action plans are detailed throughout this portfolio.
                         </p>
                     </div>
@@ -249,122 +255,122 @@
         <section id="know-myself" class="scroll-mt-24">
             <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
                 <div class="flex items-center gap-3.5">
-                    <span class="w-11 h-11 rounded-2xl bg-forest text-gold font-display font-extrabold flex items-center justify-center text-base shadow-sm">02</span>
+                    <span class="w-11 h-11 rounded-2xl bg-navy text-gold font-display font-extrabold flex items-center justify-center text-base shadow-sm">02</span>
                     <div>
-                        <p class="text-xs font-bold uppercase tracking-wider text-forest/70">Self-Discovery & Identity</p>
-                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest">Know Myself</h2>
+                        <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Self-Discovery & Identity</p>
+                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Know Myself</h2>
                     </div>
                 </div>
-                <span class="text-xs font-semibold bg-white border border-slate-200 text-slate-600 px-3.5 py-1.5 rounded-full">Page 02 • Interests, Strengths, Values & Work Style</span>
+                <span class="text-xs font-semibold bg-white border border-navy/10 text-navy px-3.5 py-1.5 rounded-full">Page 02 • Interests, Strengths, Values & Work Style</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
+                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-navy/10">
                     <div class="flex items-center gap-3 mb-5">
-                        <div class="w-10 h-10 rounded-xl bg-forest text-gold flex items-center justify-center">
+                        <div class="w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center">
                             <i data-lucide="sparkles" class="w-5 h-5"></i>
                         </div>
-                        <h3 class="font-display text-xl font-bold text-forest">My Interests</h3>
+                        <h3 class="font-display text-xl font-bold text-navy">My Interests</h3>
                     </div>
-                    <ul class="space-y-3.5 text-sm text-slate-600">
+                    <ul class="space-y-3.5 text-sm text-charcoal">
                         <li class="flex items-start gap-3">
-                            <span class="w-2 h-2 rounded-full bg-crimson mt-2 shrink-0"></span>
-                            <span><strong class="text-slate-800">Politics, History & Malay Linguistics:</strong> Strong passion for learning about the country's political development, historical events, and the Malay language.</span>
+                            <span class="w-2 h-2 rounded-full bg-gold mt-2 shrink-0"></span>
+                            <span><strong class="text-navy">Politics, History & Malay Linguistics:</strong> Strong passion for learning about the country's political development, historical events, and the Malay language.</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <span class="w-2 h-2 rounded-full bg-crimson mt-2 shrink-0"></span>
-                            <span><strong class="text-slate-800">Leadership & Organisation Management:</strong> Committed to self-development to strengthen communication skills, confidence, and teamwork.</span>
+                            <span class="w-2 h-2 rounded-full bg-gold mt-2 shrink-0"></span>
+                            <span><strong class="text-navy">Leadership & Organisation Management:</strong> Committed to self-development to strengthen communication skills, confidence, and teamwork.</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <span class="w-2 h-2 rounded-full bg-crimson mt-2 shrink-0"></span>
-                            <span><strong class="text-slate-800">Sports & Physical Activities:</strong> Active in swimming, badminton, football, and martial arts to stay physically fit and cultivate self-discipline.</span>
+                            <span class="w-2 h-2 rounded-full bg-gold mt-2 shrink-0"></span>
+                            <span><strong class="text-navy">Sports & Physical Activities:</strong> Active in swimming, badminton, football, and martial arts to stay physically fit and cultivate self-discipline.</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <span class="w-2 h-2 rounded-full bg-crimson mt-2 shrink-0"></span>
-                            <span><strong class="text-slate-800">Current Affairs & Financial Literacy:</strong> Following current issues, reading about personal financial management, and working during free time to gain real-world experience.</span>
+                            <span class="w-2 h-2 rounded-full bg-gold mt-2 shrink-0"></span>
+                            <span><strong class="text-navy">Current Affairs & Financial Literacy:</strong> Following current issues, reading about personal financial management, and working during free time to gain real-world experience.</span>
                         </li>
                     </ul>
                 </div>
 
-                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
+                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-navy/10">
                     <div class="flex items-center gap-3 mb-5">
-                        <div class="w-10 h-10 rounded-xl bg-crimson text-white flex items-center justify-center">
+                        <div class="w-10 h-10 rounded-xl bg-gold text-navy flex items-center justify-center">
                             <i data-lucide="zap" class="w-5 h-5"></i>
                         </div>
-                        <h3 class="font-display text-xl font-bold text-forest">My Strengths</h3>
+                        <h3 class="font-display text-xl font-bold text-navy">My Strengths</h3>
                     </div>
-                    <ul class="space-y-3.5 text-sm text-slate-600">
+                    <ul class="space-y-3.5 text-sm text-charcoal">
                         <li class="flex items-start gap-3">
-                            <span class="w-2 h-2 rounded-full bg-forest mt-2 shrink-0"></span>
-                            <span><strong class="text-slate-800">Attention to Detail & Good Organisation:</strong> Meticulous in completing tasks, following procedures, managing official documents, and arranging structured schedules.</span>
+                            <span class="w-2 h-2 rounded-full bg-navy mt-2 shrink-0"></span>
+                            <span><strong class="text-navy">Attention to Detail & Good Organisation:</strong> Meticulous in completing tasks, following procedures, managing official documents, and arranging structured schedules.</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <span class="w-2 h-2 rounded-full bg-forest mt-2 shrink-0"></span>
-                            <span><strong class="text-slate-800">Never Give Up Attitude:</strong> Resilient mindset—viewing every challenge as an opportunity to learn, gain experience, and improve.</span>
+                            <span class="w-2 h-2 rounded-full bg-navy mt-2 shrink-0"></span>
+                            <span><strong class="text-navy">Never Give Up Attitude:</strong> Resilient mindset—viewing every challenge as an opportunity to learn, gain experience, and improve.</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <span class="w-2 h-2 rounded-full bg-forest mt-2 shrink-0"></span>
-                            <span><strong class="text-slate-800">Leadership & Self-Control:</strong> Proven experience leading university activities while remaining calm, disciplined, and composed in demanding situations.</span>
+                            <span class="w-2 h-2 rounded-full bg-navy mt-2 shrink-0"></span>
+                            <span><strong class="text-navy">Leadership & Self-Control:</strong> Proven experience leading university activities while remaining calm, disciplined, and composed in demanding situations.</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <span class="w-2 h-2 rounded-full bg-forest mt-2 shrink-0"></span>
-                            <span><strong class="text-slate-800">Ability to Adapt:</strong> Versatile across diverse environments, shaped by military reserve training (PALAPES), prior work experience, and leading university teams.</span>
+                            <span class="w-2 h-2 rounded-full bg-navy mt-2 shrink-0"></span>
+                            <span><strong class="text-navy">Ability to Adapt:</strong> Versatile across diverse environments, shaped by military reserve training (PALAPES), prior work experience, and leading university teams.</span>
                         </li>
                     </ul>
                 </div>
 
-                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
+                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-navy/10">
                     <div class="flex items-center gap-3 mb-5">
-                        <div class="w-10 h-10 rounded-xl bg-amberwarm text-forest flex items-center justify-center">
+                        <div class="w-10 h-10 rounded-xl bg-navy-light text-gold flex items-center justify-center">
                             <i data-lucide="scale" class="w-5 h-5"></i>
                         </div>
-                        <h3 class="font-display text-xl font-bold text-forest">Personal Values</h3>
+                        <h3 class="font-display text-xl font-bold text-navy">Personal Values</h3>
                     </div>
                     <div class="space-y-4">
-                        <div class="bg-[#F8F9FA] p-4 rounded-2xl border border-slate-100">
-                            <h4 class="font-bold text-forest text-sm flex items-center gap-2">
-                                <i data-lucide="check-circle-2" class="w-4 h-4 text-crimson"></i>
+                        <div class="bg-ice p-4 rounded-2xl border border-navy/5">
+                            <h4 class="font-bold text-navy text-sm flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-dark"></i>
                                 Integrity and Accountability
                             </h4>
-                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                            <p class="text-sm text-charcoal mt-1.5 leading-relaxed">
                                 Consistently upholding honesty, professional ethics, and transparency when carrying out every duty and responsibility.
                             </p>
                         </div>
-                        <div class="bg-[#F8F9FA] p-4 rounded-2xl border border-slate-100">
-                            <h4 class="font-bold text-forest text-sm flex items-center gap-2">
-                                <i data-lucide="check-circle-2" class="w-4 h-4 text-crimson"></i>
+                        <div class="bg-ice p-4 rounded-2xl border border-navy/5">
+                            <h4 class="font-bold text-navy text-sm flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-dark"></i>
                                 Discipline and Responsibility
                             </h4>
-                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                            <p class="text-sm text-charcoal mt-1.5 leading-relaxed">
                                 Valuing punctuality, adherence to rules, and giving full commitment to every task assigned.
                             </p>
                         </div>
                     </div>
                 </div>
 
-                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
+                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-navy/10">
                     <div class="flex items-center gap-3 mb-5">
-                        <div class="w-10 h-10 rounded-xl bg-gold text-forest flex items-center justify-center">
+                        <div class="w-10 h-10 rounded-xl bg-gold text-navy flex items-center justify-center">
                             <i data-lucide="users" class="w-5 h-5"></i>
                         </div>
-                        <h3 class="font-display text-xl font-bold text-forest">My Personality Working Style</h3>
+                        <h3 class="font-display text-xl font-bold text-navy">My Personality Working Style</h3>
                     </div>
                     <div class="space-y-4">
-                        <div class="bg-[#F8F9FA] p-4 rounded-2xl border border-slate-100">
-                            <h4 class="font-bold text-forest text-sm flex items-center gap-2">
-                                <i data-lucide="clipboard-check" class="w-4 h-4 text-forest"></i>
+                        <div class="bg-ice p-4 rounded-2xl border border-navy/5">
+                            <h4 class="font-bold text-navy text-sm flex items-center gap-2">
+                                <i data-lucide="clipboard-check" class="w-4 h-4 text-navy"></i>
                                 Structured and Systematic
                             </h4>
-                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                            <p class="text-sm text-charcoal mt-1.5 leading-relaxed">
                                 Excels in organised environments with clear Standard Operating Procedures (SOPs) and well-defined work systems.
                             </p>
                         </div>
-                        <div class="bg-[#F8F9FA] p-4 rounded-2xl border border-slate-100">
-                            <h4 class="font-bold text-forest text-sm flex items-center gap-2">
-                                <i data-lucide="heart-handshake" class="w-4 h-4 text-forest"></i>
+                        <div class="bg-ice p-4 rounded-2xl border border-navy/5">
+                            <h4 class="font-bold text-navy text-sm flex items-center gap-2">
+                                <i data-lucide="heart-handshake" class="w-4 h-4 text-navy"></i>
                                 People-Centred Leadership
                             </h4>
-                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                            <p class="text-sm text-charcoal mt-1.5 leading-relaxed">
                                 Actively fosters a positive working environment, resolves misunderstandings constructively, and supports team members to achieve collective excellence.
                             </p>
                         </div>
@@ -377,44 +383,44 @@
         <section id="assessments" class="scroll-mt-24">
             <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
                 <div class="flex items-center gap-3.5">
-                    <span class="w-11 h-11 rounded-2xl bg-amberwarm text-forest font-display font-extrabold flex items-center justify-center text-base shadow-sm">03</span>
+                    <span class="w-11 h-11 rounded-2xl bg-gold text-navy font-display font-extrabold flex items-center justify-center text-base shadow-sm">03</span>
                     <div>
-                        <p class="text-xs font-bold uppercase tracking-wider text-amber-700">Psychometric & Learning Diagnostics</p>
-                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest">Assessment Results: Holland RIASEC & VARK</h2>
+                        <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Psychometric & Learning Diagnostics</p>
+                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Assessment Results: Holland RIASEC & VARK</h2>
                     </div>
                 </div>
-                <span class="text-xs font-semibold bg-white border border-slate-200 text-slate-600 px-3.5 py-1.5 rounded-full">Page 03 • SCE & Mild Kinesthetic (K9)</span>
+                <span class="text-xs font-semibold bg-white border border-navy/10 text-navy px-3.5 py-1.5 rounded-full">Page 03 • SCE & Mild Kinesthetic (K9)</span>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-navy/10 flex flex-col justify-between">
                     <div>
                         <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
                             <div>
-                                <span class="text-xs font-bold uppercase tracking-wider text-crimson">Holland Career Code</span>
-                                <h3 class="font-display text-xl sm:text-2xl font-bold text-forest mt-0.5">RIASEC Personality Test Results</h3>
+                                <span class="text-xs font-bold uppercase tracking-wider text-gold-dark">Holland Career Code</span>
+                                <h3 class="font-display text-xl sm:text-2xl font-bold text-navy mt-0.5">RIASEC Personality Test Results</h3>
                             </div>
-                            <div class="flex items-center gap-1.5 bg-forest text-gold px-4 py-2 rounded-2xl font-display font-extrabold text-lg tracking-widest">
+                            <div class="flex items-center gap-1.5 bg-navy text-gold px-4 py-2 rounded-2xl font-display font-extrabold text-lg tracking-widest">
                                 S • C • E
                             </div>
                         </div>
 
                         <div class="space-y-4">
-                            <div class="p-4 rounded-2xl bg-[#F8F9FA] border-l-4 border-crimson">
-                                <h4 class="font-bold text-forest text-sm">Core Characteristics</h4>
-                                <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                            <div class="p-4 rounded-2xl bg-ice border-l-4 border-gold">
+                                <h4 class="font-bold text-navy text-sm">Core Characteristics</h4>
+                                <p class="text-sm text-charcoal mt-1 leading-relaxed">
                                     A caring, helpful, organised, careful, and disciplined individual who naturally leads and takes initiative.
                                 </p>
                             </div>
-                            <div class="p-4 rounded-2xl bg-[#F8F9FA] border-l-4 border-forest">
-                                <h4 class="font-bold text-forest text-sm">Workplace Suitability</h4>
-                                <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                            <div class="p-4 rounded-2xl bg-ice border-l-4 border-navy">
+                                <h4 class="font-bold text-navy text-sm">Workplace Suitability</h4>
+                                <p class="text-sm text-charcoal mt-1 leading-relaxed">
                                     Well-suited for organisations with established systems and procedures where human interaction is central—specifically <strong>Public Administration, Education, and Community Services</strong>.
                                 </p>
                             </div>
-                            <div class="p-4 rounded-2xl bg-[#F8F9FA] border-l-4 border-amberwarm">
-                                <h4 class="font-bold text-forest text-sm">Leadership Style</h4>
-                                <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                            <div class="p-4 rounded-2xl bg-ice border-l-4 border-navy-light">
+                                <h4 class="font-bold text-navy text-sm">Leadership Style</h4>
+                                <p class="text-sm text-charcoal mt-1 leading-relaxed">
                                     Demonstrates genuine care for team members, values collaborative teamwork, and ensures tasks are executed systematically according to established rules.
                                 </p>
                             </div>
@@ -422,11 +428,11 @@
                     </div>
                 </div>
 
-                <div class="lg:col-span-5 bg-forest text-white rounded-3xl p-6 sm:p-8 shadow-lg flex flex-col justify-between">
+                <div class="lg:col-span-5 bg-navy text-white rounded-3xl p-6 sm:p-8 shadow-lg flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-4">
                             <span class="text-xs font-bold uppercase tracking-wider text-gold">VARK Learning Model</span>
-                            <span class="bg-gold text-forest text-xs font-extrabold px-3 py-1 rounded-full">Mild Kinesthetic</span>
+                            <span class="bg-gold text-navy text-xs font-extrabold px-3 py-1 rounded-full">Mild Kinesthetic</span>
                         </div>
                         <h3 class="font-display text-xl sm:text-2xl font-bold text-white mb-2">VARK Learning Preferences</h3>
                         <p class="text-xs text-slate-300 mb-6">Score Breakdown: Visual (6), Aural (6), Read/Write (6), Kinesthetic (9)</p>
@@ -438,7 +444,7 @@
                                     <span class="text-gold">6 / 16</span>
                                 </div>
                                 <div class="w-full bg-white/10 rounded-full h-2.5 overflow-hidden">
-                                    <div class="bg-gold/70 h-2.5 rounded-full" style="width: 55%"></div>
+                                    <div class="bg-white/70 h-2.5 rounded-full" style="width: 55%"></div>
                                 </div>
                             </div>
                             <div>
@@ -447,7 +453,7 @@
                                     <span class="text-gold">6 / 16</span>
                                 </div>
                                 <div class="w-full bg-white/10 rounded-full h-2.5 overflow-hidden">
-                                    <div class="bg-gold/70 h-2.5 rounded-full" style="width: 55%"></div>
+                                    <div class="bg-white/70 h-2.5 rounded-full" style="width: 55%"></div>
                                 </div>
                             </div>
                             <div>
@@ -456,18 +462,18 @@
                                     <span class="text-gold">6 / 16</span>
                                 </div>
                                 <div class="w-full bg-white/10 rounded-full h-2.5 overflow-hidden">
-                                    <div class="bg-gold/70 h-2.5 rounded-full" style="width: 55%"></div>
+                                    <div class="bg-white/70 h-2.5 rounded-full" style="width: 55%"></div>
                                 </div>
                             </div>
                             <div>
                                 <div class="flex justify-between text-xs font-bold mb-1">
-                                    <span class="text-amberwarm flex items-center gap-1.5">
-                                        <i data-lucide="star" class="w-3.5 h-3.5 fill-amberwarm"></i> Kinesthetic (K) — Dominant
+                                    <span class="text-gold flex items-center gap-1.5">
+                                        <i data-lucide="star" class="w-3.5 h-3.5 fill-gold"></i> Kinesthetic (K) — Dominant
                                     </span>
-                                    <span class="text-amberwarm">9 / 16</span>
+                                    <span class="text-gold">9 / 16</span>
                                 </div>
                                 <div class="w-full bg-white/15 rounded-full h-3 overflow-hidden">
-                                    <div class="bg-amberwarm h-3 rounded-full" style="width: 85%"></div>
+                                    <div class="bg-gold h-3 rounded-full" style="width: 85%"></div>
                                 </div>
                             </div>
                         </div>
@@ -485,57 +491,57 @@
 
         <!-- SECTION 04: CAREER THEORY -->
         <section id="theory" class="scroll-mt-24">
-            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-slate-200/80">
-                <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 pb-5 mb-8">
+            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-navy/10">
+                <div class="flex flex-wrap items-center justify-between gap-4 border-b border-ice pb-5 mb-8">
                     <div class="flex items-center gap-3.5">
-                        <span class="w-11 h-11 rounded-2xl bg-amberwarm text-forest font-display font-extrabold flex items-center justify-center text-base shadow-sm">04</span>
+                        <span class="w-11 h-11 rounded-2xl bg-gold text-navy font-display font-extrabold flex items-center justify-center text-base shadow-sm">04</span>
                         <div>
-                            <p class="text-xs font-bold uppercase tracking-wider text-amber-700">Theoretical Foundation</p>
-                            <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest">Career Theory: Holland's RIASEC Theory</h2>
+                            <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Theoretical Foundation</p>
+                            <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Career Theory: Holland's RIASEC Theory</h2>
                         </div>
                     </div>
-                    <span class="text-xs font-semibold bg-amberwarm-light text-forest px-3.5 py-1.5 rounded-full">Page 04 • Person-Environment Fit</span>
+                    <span class="text-xs font-semibold bg-gold-light text-navy px-3.5 py-1.5 rounded-full">Page 04 • Person-Environment Fit</span>
                 </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                     <div class="lg:col-span-6 space-y-6">
-                        <div class="bg-[#F8F9FA] rounded-2xl p-6 border border-slate-200/60">
-                            <h3 class="font-display font-bold text-lg text-forest mb-2">What is the RIASEC Model?</h3>
-                            <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                        <div class="bg-ice rounded-2xl p-6 border border-navy/5">
+                            <h3 class="font-display font-bold text-lg text-navy mb-2">What is the RIASEC Model?</h3>
+                            <p class="text-sm text-charcoal leading-relaxed mb-3">
                                 Introduced by renowned psychologist <strong>John L. Holland</strong>, this theory states that job satisfaction, career stability, and strong work performance depend on how closely an individual's personality matches their work environment (<strong>Person-Environment Fit</strong>).
                             </p>
                             <div class="flex flex-wrap gap-2 pt-1">
-                                <span class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-200/70 text-slate-700">Realistic (R)</span>
-                                <span class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-200/70 text-slate-700">Investigative (I)</span>
-                                <span class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-200/70 text-slate-700">Artistic (A)</span>
-                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-crimson text-white">Social (S)</span>
-                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-forest text-gold">Enterprising (E)</span>
-                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-amberwarm text-forest">Conventional (C)</span>
+                                <span class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-white text-charcoal border border-navy/10">Realistic (R)</span>
+                                <span class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-white text-charcoal border border-navy/10">Investigative (I)</span>
+                                <span class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-white text-charcoal border border-navy/10">Artistic (A)</span>
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-navy text-gold">Social (S)</span>
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-navy-light text-white">Enterprising (E)</span>
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-gold text-navy">Conventional (C)</span>
                             </div>
                         </div>
 
                         <div>
-                            <h3 class="font-display font-bold text-lg text-forest mb-3">The Hexagon Model Dynamics</h3>
+                            <h3 class="font-display font-bold text-lg text-navy mb-3">The Hexagon Model Dynamics</h3>
                             <div class="space-y-3">
-                                <div class="flex items-start gap-3 p-4 rounded-2xl bg-[#F8F9FA] border border-slate-100">
-                                    <div class="w-8 h-8 rounded-lg bg-forest text-gold font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">01</div>
+                                <div class="flex items-start gap-3 p-4 rounded-2xl bg-ice border border-navy/5">
+                                    <div class="w-8 h-8 rounded-lg bg-navy text-gold font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">01</div>
                                     <div>
-                                        <h4 class="font-bold text-sm text-forest">Congruence</h4>
-                                        <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Higher job satisfaction occurs when personal attributes align directly with workplace tasks and expectations.</p>
+                                        <h4 class="font-bold text-sm text-navy">Congruence</h4>
+                                        <p class="text-xs sm:text-sm text-charcoal mt-0.5">Higher job satisfaction occurs when personal attributes align directly with workplace tasks and expectations.</p>
                                     </div>
                                 </div>
-                                <div class="flex items-start gap-3 p-4 rounded-2xl bg-[#F8F9FA] border border-slate-100">
-                                    <div class="w-8 h-8 rounded-lg bg-forest text-gold font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">02</div>
+                                <div class="flex items-start gap-3 p-4 rounded-2xl bg-ice border border-navy/5">
+                                    <div class="w-8 h-8 rounded-lg bg-navy text-gold font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">02</div>
                                     <div>
-                                        <h4 class="font-bold text-sm text-forest">Consistency</h4>
-                                        <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Personality types situated adjacent to one another on the hexagon (such as <strong>S, E, and C</strong>) share psychological harmony and complementary competencies.</p>
+                                        <h4 class="font-bold text-sm text-navy">Consistency</h4>
+                                        <p class="text-xs sm:text-sm text-charcoal mt-0.5">Personality types situated adjacent to one another on the hexagon (such as <strong>S, E, and C</strong>) share psychological harmony and complementary competencies.</p>
                                     </div>
                                 </div>
-                                <div class="flex items-start gap-3 p-4 rounded-2xl bg-[#F8F9FA] border border-slate-100">
-                                    <div class="w-8 h-8 rounded-lg bg-forest text-gold font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">03</div>
+                                <div class="flex items-start gap-3 p-4 rounded-2xl bg-ice border border-navy/5">
+                                    <div class="w-8 h-8 rounded-lg bg-navy text-gold font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">03</div>
                                     <div>
-                                        <h4 class="font-bold text-sm text-forest">Calculated Predictability</h4>
-                                        <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Long-term career stability increases when a person's dominant code guides occupational selection.</p>
+                                        <h4 class="font-bold text-sm text-navy">Calculated Predictability</h4>
+                                        <p class="text-xs sm:text-sm text-charcoal mt-0.5">Long-term career stability increases when a person's dominant code guides occupational selection.</p>
                                     </div>
                                 </div>
                             </div>
@@ -543,36 +549,36 @@
                     </div>
 
                     <div class="lg:col-span-6 space-y-4">
-                        <h3 class="font-display font-bold text-lg text-forest">Core RIASEC Dimensions (Dominant Triad)</h3>
+                        <h3 class="font-display font-bold text-lg text-navy">Core RIASEC Dimensions (Dominant Triad)</h3>
                         
-                        <div class="p-5 rounded-2xl bg-crimson-light border border-crimson/20 flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-2xl bg-crimson text-white font-display font-extrabold text-xl flex items-center justify-center shrink-0">S</div>
+                        <div class="p-5 rounded-2xl bg-ice border border-navy/15 flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-navy text-gold font-display font-extrabold text-xl flex items-center justify-center shrink-0">S</div>
                             <div>
-                                <span class="text-[11px] font-bold uppercase tracking-wider text-crimson">The Helpers</span>
-                                <h4 class="font-display font-bold text-lg text-forest">Social</h4>
-                                <p class="text-sm text-slate-700 mt-1 leading-relaxed">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-gold-dark">The Helpers</span>
+                                <h4 class="font-display font-bold text-lg text-navy">Social</h4>
+                                <p class="text-sm text-charcoal mt-1 leading-relaxed">
                                     Cooperative, empathetic, and focused on training, guiding, mentoring, and serving the community.
                                 </p>
                             </div>
                         </div>
 
-                        <div class="p-5 rounded-2xl bg-amberwarm-light border border-amberwarm/40 flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-2xl bg-amberwarm text-forest font-display font-extrabold text-xl flex items-center justify-center shrink-0">C</div>
+                        <div class="p-5 rounded-2xl bg-gold-light border border-gold/40 flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-gold text-navy font-display font-extrabold text-xl flex items-center justify-center shrink-0">C</div>
                             <div>
-                                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800">The Organizers</span>
-                                <h4 class="font-display font-bold text-lg text-forest">Conventional</h4>
-                                <p class="text-sm text-slate-700 mt-1 leading-relaxed">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-navy">The Organizers</span>
+                                <h4 class="font-display font-bold text-lg text-navy">Conventional</h4>
+                                <p class="text-sm text-charcoal mt-1 leading-relaxed">
                                     Detail-oriented, data-driven, structured, methodical, and compliant with rules and standard procedures.
                                 </p>
                             </div>
                         </div>
 
-                        <div class="p-5 rounded-2xl bg-forest/5 border border-forest/20 flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-2xl bg-forest text-gold font-display font-extrabold text-xl flex items-center justify-center shrink-0">E</div>
+                        <div class="p-5 rounded-2xl bg-ice border border-navy/15 flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-navy-light text-white font-display font-extrabold text-xl flex items-center justify-center shrink-0">E</div>
                             <div>
-                                <span class="text-[11px] font-bold uppercase tracking-wider text-forest">The Persuaders / Leaders</span>
-                                <h4 class="font-display font-bold text-lg text-forest">Enterprising</h4>
-                                <p class="text-sm text-slate-700 mt-1 leading-relaxed">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-gold-dark">The Persuaders / Leaders</span>
+                                <h4 class="font-display font-bold text-lg text-navy">Enterprising</h4>
+                                <p class="text-sm text-charcoal mt-1 leading-relaxed">
                                     Driven, confident, assertive, and skilled in negotiation, diplomacy, project execution, and leadership.
                                 </p>
                             </div>
@@ -586,48 +592,48 @@
         <section id="application" class="scroll-mt-24">
             <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
                 <div class="flex items-center gap-3.5">
-                    <span class="w-11 h-11 rounded-2xl bg-crimson text-white font-display font-extrabold flex items-center justify-center text-base shadow-sm">05</span>
+                    <span class="w-11 h-11 rounded-2xl bg-navy text-gold font-display font-extrabold flex items-center justify-center text-base shadow-sm">05</span>
                     <div>
-                        <p class="text-xs font-bold uppercase tracking-wider text-crimson">Personal Alignment</p>
-                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest">Application of Holland's Theory to Myself & Career Choice</h2>
+                        <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Personal Alignment</p>
+                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Application of Holland's Theory to Myself & Career Choice</h2>
                     </div>
                 </div>
-                <span class="text-xs font-semibold bg-white border border-slate-200 text-slate-600 px-3.5 py-1.5 rounded-full">Page 05 • Dominant Profile Code: SCE</span>
+                <span class="text-xs font-semibold bg-white border border-navy/10 text-navy px-3.5 py-1.5 rounded-full">Page 05 • Dominant Profile Code: SCE</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
-                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/80">
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-navy/10">
                     <div class="flex items-center justify-between mb-4">
-                        <span class="px-3 py-1 rounded-full bg-crimson text-white text-xs font-bold">Social (S) — The Helpers</span>
-                        <i data-lucide="heart" class="w-5 h-5 text-crimson"></i>
+                        <span class="px-3 py-1 rounded-full bg-navy text-gold text-xs font-bold">Social (S) — The Helpers</span>
+                        <i data-lucide="heart" class="w-5 h-5 text-navy"></i>
                     </div>
-                    <p class="text-sm text-slate-600 leading-relaxed">
+                    <p class="text-sm text-charcoal leading-relaxed">
                         Demonstrated through my commitment to helping others, guiding peers, and participating actively in university programmes and community service. I deeply value harmonious relationships and the well-being of others.
                     </p>
                 </div>
 
-                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/80">
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-navy/10">
                     <div class="flex items-center justify-between mb-4">
-                        <span class="px-3 py-1 rounded-full bg-amberwarm text-forest text-xs font-bold">Conventional (C) — The Organizers</span>
-                        <i data-lucide="folder-check" class="w-5 h-5 text-amber-700"></i>
+                        <span class="px-3 py-1 rounded-full bg-gold text-navy text-xs font-bold">Conventional (C) — The Organizers</span>
+                        <i data-lucide="folder-check" class="w-5 h-5 text-gold-dark"></i>
                     </div>
-                    <p class="text-sm text-slate-600 leading-relaxed">
+                    <p class="text-sm text-charcoal leading-relaxed">
                         Reflected in my respect for order, accuracy, and accountability. I am highly comfortable managing official documents, arranging schedules, planning events, and ensuring tasks are executed according to plan.
                     </p>
                 </div>
 
-                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/80">
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-navy/10">
                     <div class="flex items-center justify-between mb-4">
-                        <span class="px-3 py-1 rounded-full bg-forest text-gold text-xs font-bold">Enterprising (E) — The Leaders</span>
-                        <i data-lucide="flag" class="w-5 h-5 text-forest"></i>
+                        <span class="px-3 py-1 rounded-full bg-navy-light text-white text-xs font-bold">Enterprising (E) — The Leaders</span>
+                        <i data-lucide="flag" class="w-5 h-5 text-navy-light"></i>
                     </div>
-                    <p class="text-sm text-slate-600 leading-relaxed">
+                    <p class="text-sm text-charcoal leading-relaxed">
                         Evidenced by my passion for leading projects and making strategic decisions. Through university leadership roles and <strong>PALAPES Darat</strong>, I have strengthened my confidence, communication, and composure under pressure.
                     </p>
                 </div>
             </div>
 
-            <div class="bg-forest text-white rounded-3xl p-6 sm:p-8 shadow-md">
+            <div class="bg-navy text-white rounded-3xl p-6 sm:p-8 shadow-md">
                 <h3 class="font-display text-xl font-bold text-gold mb-4 flex items-center gap-2">
                     <i data-lucide="git-merge" class="w-5 h-5"></i>
                     <span>How Holland's SCE Profile Supports My Dual Career Ambitions</span>
@@ -653,46 +659,46 @@
             </div>
         </section>
 
-        <!-- SECTION 06: MY CAREER DECISION (WITH EMBEDDED TEACHER & MILITARY PHOTOS) -->
+        <!-- SECTION 06: MY CAREER DECISION -->
         <section id="career-decision" class="scroll-mt-24">
             <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
                 <div class="flex items-center gap-3.5">
-                    <span class="w-11 h-11 rounded-2xl bg-forest text-gold font-display font-extrabold flex items-center justify-center text-base shadow-sm">06</span>
+                    <span class="w-11 h-11 rounded-2xl bg-navy text-gold font-display font-extrabold flex items-center justify-center text-base shadow-sm">06</span>
                     <div>
-                        <p class="text-xs font-bold uppercase tracking-wider text-forest/70">Career Pathways & Visual Evidence</p>
-                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest">My Career Decision</h2>
+                        <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Career Pathways & Visual Evidence</p>
+                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">My Career Decision</h2>
                     </div>
                 </div>
-                <span class="text-xs font-semibold bg-white border border-slate-200 text-slate-600 px-3.5 py-1.5 rounded-full">Page 06 • Main & Alternative Careers</span>
+                <span class="text-xs font-semibold bg-white border border-navy/10 text-navy px-3.5 py-1.5 rounded-full">Page 06 • Main & Alternative Careers</span>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                <!-- MAIN CAREER: TEACHER (teacher.jpg) -->
-                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-200/80 flex flex-col">
-                    <div class="p-5 bg-slate-50 border-b border-slate-100">
-                        <div class="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-slate-200">
+                <!-- MAIN CAREER: TEACHER -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-navy/10 flex flex-col">
+                    <div class="p-5 bg-ice/60 border-b border-navy/10">
+                        <div class="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-ice">
                             <img src="WhatsApp Image 2026-12-10 at 23.19.40.jpeg.jpeg" alt="Teaching and Presentation Activity" class="w-full h-full object-cover">
                         </div>
                     </div>
 
                     <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
                         <div>
-                            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-crimson-light text-crimson text-xs font-bold mb-3">
-                                <i data-lucide="star" class="w-3.5 h-3.5 fill-crimson"></i>
+                            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold-light text-navy text-xs font-bold mb-3">
+                                <i data-lucide="star" class="w-3.5 h-3.5 fill-gold text-gold"></i>
                                 <span>MAIN CAREER CHOICE</span>
                             </div>
-                            <h3 class="font-display text-2xl font-bold text-forest mb-4">Teacher (Educator)</h3>
-                            <ul class="space-y-3 text-sm text-slate-600 leading-relaxed">
+                            <h3 class="font-display text-2xl font-bold text-navy mb-4">Teacher (Educator)</h3>
+                            <ul class="space-y-3 text-sm text-charcoal leading-relaxed">
                                 <li class="flex items-start gap-2.5">
-                                    <i data-lucide="check" class="w-4 h-4 text-crimson shrink-0 mt-1"></i>
+                                    <i data-lucide="check" class="w-4 h-4 text-gold-dark shrink-0 mt-1"></i>
                                     <span>My primary ambition is to serve as an educator within the national educational system, nurturing students who are <strong>knowledgeable, disciplined, and well-mannered</strong>.</span>
                                 </li>
                                 <li class="flex items-start gap-2.5">
-                                    <i data-lucide="check" class="w-4 h-4 text-crimson shrink-0 mt-1"></i>
+                                    <i data-lucide="check" class="w-4 h-4 text-gold-dark shrink-0 mt-1"></i>
                                     <span>A fulfilling profession that enables me to share knowledge, mentor learners, and empower students to realise their fullest potential.</span>
                                 </li>
                                 <li class="flex items-start gap-2.5">
-                                    <i data-lucide="check" class="w-4 h-4 text-crimson shrink-0 mt-1"></i>
+                                    <i data-lucide="check" class="w-4 h-4 text-gold-dark shrink-0 mt-1"></i>
                                     <span>Aligns directly with my passion for helping others while applying the communication, governance, and leadership skills cultivated throughout my Public Management degree.</span>
                                 </li>
                             </ul>
@@ -700,32 +706,32 @@
                     </div>
                 </div>
 
-                <!-- ALTERNATIVE CAREER: MILITARY OFFICER (military.jpg) -->
-                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-200/80 flex flex-col">
-                    <div class="p-5 bg-slate-50 border-b border-slate-100">
-                        <div class="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-slate-200">
+                <!-- ALTERNATIVE CAREER: MILITARY OFFICER -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-navy/10 flex flex-col">
+                    <div class="p-5 bg-ice/60 border-b border-navy/10">
+                        <div class="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-ice">
                             <img src="GAMBAR NO. 5.jpeg.jpeg" alt="PALAPES Darat Uniform Photo" class="w-full h-full object-cover object-top">
                         </div>
                     </div>
 
                     <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
                         <div>
-                            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-forest/10 text-forest text-xs font-bold mb-3">
-                                <i data-lucide="shield" class="w-3.5 h-3.5"></i>
+                            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-navy/10 text-navy text-xs font-bold mb-3">
+                                <i data-lucide="shield" class="w-3.5 h-3.5 text-navy"></i>
                                 <span>ALTERNATIVE CAREER PATHWAY</span>
                             </div>
-                            <h3 class="font-display text-2xl font-bold text-forest mb-4">Military Officer</h3>
-                            <ul class="space-y-3 text-sm text-slate-600 leading-relaxed">
+                            <h3 class="font-display text-2xl font-bold text-navy mb-4">Military Officer</h3>
+                            <ul class="space-y-3 text-sm text-charcoal leading-relaxed">
                                 <li class="flex items-start gap-2.5">
-                                    <i data-lucide="check" class="w-4 h-4 text-forest shrink-0 mt-1"></i>
+                                    <i data-lucide="check" class="w-4 h-4 text-navy shrink-0 mt-1"></i>
                                     <span>A compelling alternative career in the vital sector of <strong>national defence and security</strong>.</span>
                                 </li>
                                 <li class="flex items-start gap-2.5">
-                                    <i data-lucide="check" class="w-4 h-4 text-forest shrink-0 mt-1"></i>
+                                    <i data-lucide="check" class="w-4 h-4 text-navy shrink-0 mt-1"></i>
                                     <span>Dedicated to safeguarding the nation, preserving state sovereignty, and executing military operations in an orderly, disciplined, and accountable manner.</span>
                                 </li>
                                 <li class="flex items-start gap-2.5">
-                                    <i data-lucide="check" class="w-4 h-4 text-forest shrink-0 mt-1"></i>
+                                    <i data-lucide="check" class="w-4 h-4 text-navy shrink-0 mt-1"></i>
                                     <span>Enables me to directly apply tactical and leadership competencies gained through the <strong>Reserve Officers Training Unit (PALAPES)</strong> while maintaining peak physical and mental fitness.</span>
                                 </li>
                             </ul>
@@ -739,57 +745,57 @@
         <section id="qualifications" class="scroll-mt-24">
             <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
                 <div class="flex items-center gap-3.5">
-                    <span class="w-11 h-11 rounded-2xl bg-forest text-gold font-display font-extrabold flex items-center justify-center text-base shadow-sm">07</span>
+                    <span class="w-11 h-11 rounded-2xl bg-navy text-gold font-display font-extrabold flex items-center justify-center text-base shadow-sm">07</span>
                     <div>
-                        <p class="text-xs font-bold uppercase tracking-wider text-forest/70">Competencies & Statutory Standards</p>
-                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest">Skills & Qualifications Required</h2>
+                        <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Competencies & Statutory Standards</p>
+                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Skills & Qualifications Required</h2>
                     </div>
                 </div>
-                <span class="text-xs font-semibold bg-white border border-slate-200 text-slate-600 px-3.5 py-1.5 rounded-full">Page 07 • Development & Requirements</span>
+                <span class="text-xs font-semibold bg-white border border-navy/10 text-navy px-3.5 py-1.5 rounded-full">Page 07 • Development & Requirements</span>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm border border-slate-200/80">
-                    <div class="w-10 h-10 rounded-xl bg-crimson text-white flex items-center justify-center mb-4">
+                <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm border border-navy/10">
+                    <div class="w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center mb-4">
                         <i data-lucide="trending-up" class="w-5 h-5"></i>
                     </div>
-                    <h3 class="font-display text-lg font-bold text-forest mb-4">Skills I Need to Develop</h3>
+                    <h3 class="font-display text-lg font-bold text-navy mb-4">Skills I Need to Develop</h3>
                     <div class="space-y-3.5 text-sm">
-                        <div class="p-3.5 rounded-2xl bg-[#F8F9FA]">
-                            <p class="font-bold text-forest">Communication & Public Speaking</p>
-                            <p class="text-slate-600 text-xs mt-1">Enhance presentation delivery, clarity of explanation, and persuasive articulation of ideas.</p>
+                        <div class="p-3.5 rounded-2xl bg-ice">
+                            <p class="font-bold text-navy">Communication & Public Speaking</p>
+                            <p class="text-charcoal text-xs mt-1">Enhance presentation delivery, clarity of explanation, and persuasive articulation of ideas.</p>
                         </div>
-                        <div class="p-3.5 rounded-2xl bg-[#F8F9FA]">
-                            <p class="font-bold text-forest">Leadership & Management</p>
-                            <p class="text-slate-600 text-xs mt-1">Lead and coordinate complex tasks, make sound decisions, and guide teams effectively.</p>
+                        <div class="p-3.5 rounded-2xl bg-ice">
+                            <p class="font-bold text-navy">Leadership & Management</p>
+                            <p class="text-charcoal text-xs mt-1">Lead and coordinate complex tasks, make sound decisions, and guide teams effectively.</p>
                         </div>
-                        <div class="p-3.5 rounded-2xl bg-[#F8F9FA]">
-                            <p class="font-bold text-forest">Discipline & Self-Management</p>
-                            <p class="text-slate-600 text-xs mt-1">Strengthen self-discipline, punctuality, respect for regulations, and task accountability.</p>
+                        <div class="p-3.5 rounded-2xl bg-ice">
+                            <p class="font-bold text-navy">Discipline & Self-Management</p>
+                            <p class="text-charcoal text-xs mt-1">Strengthen self-discipline, punctuality, respect for regulations, and task accountability.</p>
                         </div>
-                        <div class="p-3.5 rounded-2xl bg-[#F8F9FA]">
-                            <p class="font-bold text-forest">Physical & Mental Strength</p>
-                            <p class="text-slate-600 text-xs mt-1">Build physical endurance, emotional regulation, and resilience in high-stress environments.</p>
+                        <div class="p-3.5 rounded-2xl bg-ice">
+                            <p class="font-bold text-navy">Physical & Mental Strength</p>
+                            <p class="text-charcoal text-xs mt-1">Build physical endurance, emotional regulation, and resilience in high-stress environments.</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm border border-slate-200/80">
-                    <div class="w-10 h-10 rounded-xl bg-forest text-gold flex items-center justify-center mb-4">
+                <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm border border-navy/10">
+                    <div class="w-10 h-10 rounded-xl bg-gold text-navy flex items-center justify-center mb-4">
                         <i data-lucide="file-badge" class="w-5 h-5"></i>
                     </div>
-                    <h3 class="font-display text-lg font-bold text-forest mb-4">Academic & Statutory Qualifications</h3>
+                    <h3 class="font-display text-lg font-bold text-navy mb-4">Academic & Statutory Qualifications</h3>
                     <div class="space-y-4 text-sm">
-                        <div class="p-4 rounded-2xl bg-crimson-light border border-crimson/15">
-                            <p class="text-xs font-extrabold uppercase tracking-wider text-crimson mb-1.5">Teaching Position (SPP)</p>
-                            <ul class="space-y-2 text-xs text-slate-700 list-disc pl-4">
+                        <div class="p-4 rounded-2xl bg-gold-light border border-gold/40">
+                            <p class="text-xs font-extrabold uppercase tracking-wider text-navy mb-1.5">Teaching Position (SPP)</p>
+                            <ul class="space-y-2 text-xs text-charcoal list-disc pl-4">
                                 <li>A recognised three-year Bachelor's Degree in Education or a related field supplemented by a <strong>Diploma in Education / Postgraduate Diploma in Education (DPLI/PDPP)</strong>.</li>
                                 <li>Fulfil appointment criteria and pass the official selection interview conducted by the <strong>Education Service Commission (SPP)</strong>.</li>
                             </ul>
                         </div>
-                        <div class="p-4 rounded-2xl bg-forest/5 border border-forest/15">
-                            <p class="text-xs font-extrabold uppercase tracking-wider text-forest mb-1.5">Military Officer Enlistment (ATM)</p>
-                            <ul class="space-y-2 text-xs text-slate-700 list-disc pl-4">
+                        <div class="p-4 rounded-2xl bg-ice border border-navy/15">
+                            <p class="text-xs font-extrabold uppercase tracking-wider text-navy mb-1.5">Military Officer Enlistment (ATM)</p>
+                            <ul class="space-y-2 text-xs text-charcoal list-disc pl-4">
                                 <li>Possess a recognised <strong>Bachelor's Degree with Honours</strong> in a discipline required by the Malaysian Armed Forces.</li>
                                 <li>Pass comprehensive medical examinations, physical fitness assessments, and intensive military cadet training prior to commissioning.</li>
                             </ul>
@@ -797,22 +803,22 @@
                     </div>
                 </div>
 
-                <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm border border-slate-200/80">
-                    <div class="w-10 h-10 rounded-xl bg-amberwarm text-forest flex items-center justify-center mb-4">
+                <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-sm border border-navy/10">
+                    <div class="w-10 h-10 rounded-xl bg-navy-light text-gold flex items-center justify-center mb-4">
                         <i data-lucide="rocket" class="w-5 h-5"></i>
                     </div>
-                    <h3 class="font-display text-lg font-bold text-forest mb-4">My Personal Development Initiatives</h3>
-                    <div class="space-y-4 text-sm text-slate-600">
-                        <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-[#F8F9FA]">
-                            <span class="w-6 h-6 rounded-full bg-forest text-gold text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+                    <h3 class="font-display text-lg font-bold text-navy mb-4">My Personal Development Initiatives</h3>
+                    <div class="space-y-4 text-sm text-charcoal">
+                        <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-ice">
+                            <span class="w-6 h-6 rounded-full bg-navy text-gold text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
                             <p class="text-xs sm:text-sm leading-relaxed">Continuously sharpen leadership capabilities and command discipline through the <strong>PALAPES Darat</strong> officer cadet training programme.</p>
                         </div>
-                        <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-[#F8F9FA]">
-                            <span class="w-6 h-6 rounded-full bg-forest text-gold text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+                        <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-ice">
+                            <span class="w-6 h-6 rounded-full bg-navy text-gold text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
                             <p class="text-xs sm:text-sm leading-relaxed">Actively organise and manage university forums and community service initiatives (such as SULAM) to build practical project management experience.</p>
                         </div>
-                        <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-[#F8F9FA]">
-                            <span class="w-6 h-6 rounded-full bg-forest text-gold text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+                        <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-ice">
+                            <span class="w-6 h-6 rounded-full bg-navy text-gold text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
                             <p class="text-xs sm:text-sm leading-relaxed">Refine administrative proficiency in drafting <strong>official meeting minutes, event paperwork, and executive working papers</strong>.</p>
                         </div>
                     </div>
@@ -822,53 +828,53 @@
 
         <!-- SECTION 08: CAREER ACTION PLAN -->
         <section id="action-plan" class="scroll-mt-24">
-            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-slate-200/80">
-                <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 pb-5 mb-8">
+            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-navy/10">
+                <div class="flex flex-wrap items-center justify-between gap-4 border-b border-ice pb-5 mb-8">
                     <div class="flex items-center gap-3.5">
-                        <span class="w-11 h-11 rounded-2xl bg-amberwarm text-forest font-display font-extrabold flex items-center justify-center text-base shadow-sm">08</span>
+                        <span class="w-11 h-11 rounded-2xl bg-gold text-navy font-display font-extrabold flex items-center justify-center text-base shadow-sm">08</span>
                         <div>
-                            <p class="text-xs font-bold uppercase tracking-wider text-amber-700">Strategic Roadmap</p>
-                            <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest">Career Action Plan & Alternative Pathway</h2>
+                            <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Strategic Roadmap</p>
+                            <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Career Action Plan & Alternative Pathway</h2>
                         </div>
                     </div>
-                    <span class="text-xs font-semibold bg-amberwarm-light text-forest px-3.5 py-1.5 rounded-full">Page 08 • Semesters 5, 6, 7 & Beyond</span>
+                    <span class="text-xs font-semibold bg-gold-light text-navy px-3.5 py-1.5 rounded-full">Page 08 • Semesters 5, 6, 7 & Beyond</span>
                 </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
                     <div class="lg:col-span-6 space-y-6">
-                        <div class="bg-forest text-white rounded-2xl p-6">
+                        <div class="bg-navy text-white rounded-2xl p-6">
                             <h3 class="font-display font-bold text-lg text-gold mb-4 flex items-center gap-2">
                                 <i data-lucide="flag-triangle-right" class="w-5 h-5"></i>
                                 <span>Short-Term Goals (Final Year at UUM)</span>
                             </h3>
                             <ul class="space-y-3 text-sm text-slate-200">
                                 <li class="flex items-start gap-3">
-                                    <i data-lucide="award" class="w-4 h-4 text-amberwarm shrink-0 mt-1"></i>
+                                    <i data-lucide="award" class="w-4 h-4 text-gold shrink-0 mt-1"></i>
                                     <span>Graduate with Honours in Bachelor of Public Management achieving a <strong>CGPA of 3.67 or higher (First Class Honours)</strong>.</span>
                                 </li>
                                 <li class="flex items-start gap-3">
-                                    <i data-lucide="shield-alert" class="w-4 h-4 text-amberwarm shrink-0 mt-1"></i>
+                                    <i data-lucide="shield-alert" class="w-4 h-4 text-gold shrink-0 mt-1"></i>
                                     <span>Successfully complete cadet training at PALAPES and earn the <strong>Royal Commission (Pentauliahan Diraja)</strong>.</span>
                                 </li>
                                 <li class="flex items-start gap-3">
-                                    <i data-lucide="briefcase" class="w-4 h-4 text-amberwarm shrink-0 mt-1"></i>
+                                    <i data-lucide="briefcase" class="w-4 h-4 text-gold shrink-0 mt-1"></i>
                                     <span>Complete an impactful <strong>public sector internship in Semester 7</strong>.</span>
                                 </li>
                             </ul>
                         </div>
 
-                        <div class="bg-[#F8F9FA] rounded-2xl p-6 border border-slate-200/80">
-                            <h3 class="font-display font-bold text-lg text-forest mb-3 flex items-center gap-2">
-                                <i data-lucide="compass" class="w-5 h-5 text-crimson"></i>
+                        <div class="bg-ice rounded-2xl p-6 border border-navy/10">
+                            <h3 class="font-display font-bold text-lg text-navy mb-3 flex items-center gap-2">
+                                <i data-lucide="compass" class="w-5 h-5 text-gold-dark"></i>
                                 <span>Contingency / Alternative Career Pathway</span>
                             </h3>
-                            <ul class="space-y-2.5 text-sm text-slate-600">
+                            <ul class="space-y-2.5 text-sm text-charcoal">
                                 <li class="flex items-start gap-2.5">
-                                    <span class="w-2 h-2 rounded-full bg-crimson mt-2 shrink-0"></span>
+                                    <span class="w-2 h-2 rounded-full bg-gold mt-2 shrink-0"></span>
                                     <span>Pursue opportunities in established private corporations or Government-Linked Companies (GLCs) as a <strong>Human Resource Executive</strong>.</span>
                                 </li>
                                 <li class="flex items-start gap-2.5">
-                                    <span class="w-2 h-2 rounded-full bg-crimson mt-2 shrink-0"></span>
+                                    <span class="w-2 h-2 rounded-full bg-gold mt-2 shrink-0"></span>
                                     <span>Continue part-time postgraduate studies (Master's level) in <strong>Public Management, Linguistics, or Political Science</strong>.</span>
                                 </li>
                             </ul>
@@ -876,36 +882,36 @@
                     </div>
 
                     <div class="lg:col-span-6">
-                        <h3 class="font-display font-bold text-lg text-forest mb-5">Action Timeline (Semesters 5, 6 & 7)</h3>
-                        <div class="relative pl-7 border-l-2 border-forest/20 space-y-6">
+                        <h3 class="font-display font-bold text-lg text-navy mb-5">Action Timeline (Semesters 5, 6 & 7)</h3>
+                        <div class="relative pl-7 border-l-2 border-navy/20 space-y-6">
                             <div class="relative">
-                                <span class="absolute -left-[35px] top-1 w-4 h-4 rounded-full bg-crimson ring-4 ring-white"></span>
-                                <div class="bg-[#F8F9FA] p-5 rounded-2xl border border-slate-200/60">
-                                    <span class="text-xs font-bold uppercase tracking-wider text-crimson">Phase 1 • Semester 5 & 6</span>
-                                    <h4 class="font-display font-bold text-base text-forest mt-1">Academic Excellence & Co-Curricular Leadership</h4>
-                                    <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                <span class="absolute -left-[35px] top-1 w-4 h-4 rounded-full bg-gold ring-4 ring-white"></span>
+                                <div class="bg-ice p-5 rounded-2xl border border-navy/5">
+                                    <span class="text-xs font-bold uppercase tracking-wider text-gold-dark">Phase 1 • Semester 5 & 6</span>
+                                    <h4 class="font-display font-bold text-base text-navy mt-1">Academic Excellence & Co-Curricular Leadership</h4>
+                                    <p class="text-sm text-charcoal mt-1.5 leading-relaxed">
                                         Maintain strong academic grades towards First Class Honours while actively participating in university leadership, forums, and PALAPES Darat training.
                                     </p>
                                 </div>
                             </div>
 
                             <div class="relative">
-                                <span class="absolute -left-[35px] top-1 w-4 h-4 rounded-full bg-amberwarm ring-4 ring-white"></span>
-                                <div class="bg-[#F8F9FA] p-5 rounded-2xl border border-slate-200/60">
-                                    <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Phase 2 • Semester 7 (Internship)</span>
-                                    <h4 class="font-display font-bold text-base text-forest mt-1">Public Sector Immersion & Networking</h4>
-                                    <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                <span class="absolute -left-[35px] top-1 w-4 h-4 rounded-full bg-navy-light ring-4 ring-white"></span>
+                                <div class="bg-ice p-5 rounded-2xl border border-navy/5">
+                                    <span class="text-xs font-bold uppercase tracking-wider text-navy-light">Phase 2 • Semester 7 (Internship)</span>
+                                    <h4 class="font-display font-bold text-base text-navy mt-1">Public Sector Immersion & Networking</h4>
+                                    <p class="text-sm text-charcoal mt-1.5 leading-relaxed">
                                         Gain firsthand understanding of public sector administration, build professional networks, and acquire practical administrative experience during the industrial placement.
                                     </p>
                                 </div>
                             </div>
 
                             <div class="relative">
-                                <span class="absolute -left-[35px] top-1 w-4 h-4 rounded-full bg-forest ring-4 ring-white"></span>
-                                <div class="bg-[#F8F9FA] p-5 rounded-2xl border border-slate-200/60">
-                                    <span class="text-xs font-bold uppercase tracking-wider text-forest">Phase 3 • Continuous Development</span>
-                                    <h4 class="font-display font-bold text-base text-forest mt-1">Policy Awareness & Professional Readiness</h4>
-                                    <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                <span class="absolute -left-[35px] top-1 w-4 h-4 rounded-full bg-navy ring-4 ring-white"></span>
+                                <div class="bg-ice p-5 rounded-2xl border border-navy/5">
+                                    <span class="text-xs font-bold uppercase tracking-wider text-navy">Phase 3 • Continuous Development</span>
+                                    <h4 class="font-display font-bold text-base text-navy mt-1">Policy Awareness & Professional Readiness</h4>
+                                    <p class="text-sm text-charcoal mt-1.5 leading-relaxed">
                                         Stay consistently informed on national current affairs, particularly developments in <strong>educational policies (KPM/SPP)</strong> and <strong>national defence (ATM)</strong>.
                                     </p>
                                 </div>
@@ -918,33 +924,33 @@
 
         <!-- SECTION 09: REFLECTION, CONCLUSION & REFERENCES -->
         <section id="reflection" class="scroll-mt-24 space-y-8">
-            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-slate-200/80">
-                <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 pb-5 mb-8">
+            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-navy/10">
+                <div class="flex flex-wrap items-center justify-between gap-4 border-b border-ice pb-5 mb-8">
                     <div class="flex items-center gap-3.5">
-                        <span class="w-11 h-11 rounded-2xl bg-crimson text-white font-display font-extrabold flex items-center justify-center text-base shadow-sm">09</span>
+                        <span class="w-11 h-11 rounded-2xl bg-navy text-gold font-display font-extrabold flex items-center justify-center text-base shadow-sm">09</span>
                         <div>
-                            <p class="text-xs font-bold uppercase tracking-wider text-crimson">Synthesis & Academic Sources</p>
-                            <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest">Reflection & Conclusion</h2>
+                            <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Synthesis & Academic Sources</p>
+                            <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Reflection & Conclusion</h2>
                         </div>
                     </div>
-                    <span class="text-xs font-semibold bg-crimson-light text-crimson px-3.5 py-1.5 rounded-full">Page 09 • Final Synthesis</span>
+                    <span class="text-xs font-semibold bg-gold-light text-navy px-3.5 py-1.5 rounded-full">Page 09 • Final Synthesis</span>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div class="bg-[#F8F9FA] rounded-2xl p-6 border border-slate-200/60 space-y-3">
-                        <h3 class="font-display text-lg font-bold text-forest flex items-center gap-2">
-                            <i data-lucide="lightbulb" class="w-5 h-5 text-amberwarm"></i>
+                    <div class="bg-ice rounded-2xl p-6 border border-navy/5 space-y-3">
+                        <h3 class="font-display text-lg font-bold text-navy flex items-center gap-2">
+                            <i data-lucide="lightbulb" class="w-5 h-5 text-gold-dark"></i>
                             <span>Personal Reflection</span>
                         </h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
+                        <p class="text-sm text-charcoal leading-relaxed">
                             Previously, I aspired to become a teacher without fully understanding the psychological reasons why the profession suited me. Completing the <strong>RIASEC assessment</strong> provided deep self-clarity: my <strong>SCE profile</strong> confirms my natural drive to help people, work systematically, and lead teams.
                         </p>
-                        <p class="text-sm text-slate-600 leading-relaxed">
+                        <p class="text-sm text-charcoal leading-relaxed">
                             Similarly, the <strong>VARK results</strong> highlight my strength as a <strong>Kinesthetic (K) learner</strong>, reflected in my PALAPES field training and presentations. While I continue refining my public speaking skills through forums and university events, I also recognise the necessity of pursuing a formal postgraduate teaching credential upon completing my Bachelor of Public Management.
                         </p>
                     </div>
 
-                    <div class="bg-forest text-white rounded-2xl p-6 space-y-3 flex flex-col justify-between">
+                    <div class="bg-navy text-white rounded-2xl p-6 space-y-3 flex flex-col justify-between">
                         <div class="space-y-3">
                             <h3 class="font-display text-lg font-bold text-gold flex items-center gap-2">
                                 <i data-lucide="check-square" class="w-5 h-5"></i>
@@ -960,28 +966,200 @@
                     </div>
                 </div>
 
-                <div class="mt-8 pt-8 border-t border-slate-200/80">
-                    <h3 class="font-display text-base font-bold text-forest uppercase tracking-wider mb-4 flex items-center gap-2">
-                        <i data-lucide="book-marked" class="w-4 h-4 text-crimson"></i>
+                <div class="mt-8 pt-8 border-t border-ice">
+                    <h3 class="font-display text-base font-bold text-navy uppercase tracking-wider mb-4 flex items-center gap-2">
+                        <i data-lucide="book-marked" class="w-4 h-4 text-gold-dark"></i>
                         <span>References</span>
                     </h3>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-slate-600">
-                        <a href="https://www.spp.gov.my/" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-[#F8F9FA] hover:bg-gold-light/40 border border-slate-200/70 transition flex items-start justify-between gap-2 group">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-charcoal">
+                        <a href="https://www.spp.gov.my/" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-ice hover:bg-gold-light border border-navy/10 transition flex items-start justify-between gap-2 group">
                             <span>Suruhanjaya Perkhidmatan Pendidikan. (n.d.). <em>Portal Rasmi Suruhanjaya Perkhidmatan Pendidikan</em>. https://www.spp.gov.my/</span>
-                            <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-400 group-hover:text-forest shrink-0 mt-0.5"></i>
+                            <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-500 group-hover:text-navy shrink-0 mt-0.5"></i>
                         </a>
-                        <a href="https://army.mil.my/index.php/hubungi-kami/soalan-lazim/soalan-syarat-kemasukan-umum-bagi-tawaran-pilihan" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-[#F8F9FA] hover:bg-gold-light/40 border border-slate-200/70 transition flex items-start justify-between gap-2 group">
+                        <a href="https://army.mil.my/index.php/hubungi-kami/soalan-lazim/soalan-syarat-kemasukan-umum-bagi-tawaran-pilihan" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-ice hover:bg-gold-light border border-navy/10 transition flex items-start justify-between gap-2 group">
                             <span>Tentera Darat Malaysia. (n.d.). <em>Soalan Lazim Berkaitan Syarat Kemasukan Tentera Darat Malaysia</em>. https://army.mil.my/</span>
-                            <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-400 group-hover:text-forest shrink-0 mt-0.5"></i>
+                            <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-500 group-hover:text-navy shrink-0 mt-0.5"></i>
                         </a>
-                        <a href="https://prismatest.com/ms/tests/holland" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-[#F8F9FA] hover:bg-gold-light/40 border border-slate-200/70 transition flex items-start justify-between gap-2 group">
+                        <a href="https://prismatest.com/ms/tests/holland" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-ice hover:bg-gold-light border border-navy/10 transition flex items-start justify-between gap-2 group">
                             <span>Prismatest. (n.d.). <em>Ujian Kerjaya Holland (RIASEC): Percuma Dalam Talian</em>. https://prismatest.com/ms/tests/holland</span>
-                            <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-400 group-hover:text-forest shrink-0 mt-0.5"></i>
+                            <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-500 group-hover:text-navy shrink-0 mt-0.5"></i>
                         </a>
-                        <a href="https://vark-learn.com/soalselidik-vark-dalam-bahasa-melayu/" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-[#F8F9FA] hover:bg-gold-light/40 border border-slate-200/70 transition flex items-start justify-between gap-2 group">
+                        <a href="https://vark-learn.com/soalselidik-vark-dalam-bahasa-melayu/" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-ice hover:bg-gold-light border border-navy/10 transition flex items-start justify-between gap-2 group">
                             <span>VARK Learn. (n.d.). <em>Soal Selidik VARK Dalam Bahasa Melayu</em>. https://vark-learn.com/soalselidik-vark-dalam-bahasa-melayu/</span>
-                            <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-400 group-hover:text-forest shrink-0 mt-0.5"></i>
+                            <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-500 group-hover:text-navy shrink-0 mt-0.5"></i>
                         </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 10: RESUME / CURRICULUM VITAE -->
+        <section id="resume" class="scroll-mt-24">
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md border-2 border-gold/50">
+                <!-- Resume Header Banner -->
+                <div class="bg-navy text-white p-6 sm:p-10">
+                    <div class="flex flex-col md:flex-row items-center md:items-start gap-6 sm:gap-8">
+                        <div class="w-28 h-36 sm:w-32 sm:h-40 rounded-2xl overflow-hidden border-2 border-gold shadow-lg shrink-0 bg-white">
+                            <img src="GAMBAR MATRIK FORMAL.jpeg" alt="Muhammad Aiman Hakimi Formal Portrait" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center md:text-left flex-1 space-y-3">
+                            <div class="flex flex-wrap items-center justify-center md:justify-between gap-3">
+                                <div class="inline-flex items-center gap-2 bg-gold/20 border border-gold/40 text-gold px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                                    <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                                    <span>10 • Curriculum Vitae / Resume</span>
+                                </div>
+                                <button type="button" onclick="printResumeSection()" class="no-print inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-navy font-semibold text-xs px-3.5 py-2 rounded-xl shadow-sm transition cursor-pointer">
+                                    <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+                                    <span>Print / Save Resume PDF</span>
+                                </button>
+                            </div>
+                            <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white">
+                                MUHAMMAD AIMAN HAKIMI <span class="text-gold block sm:inline">BIN KAMARUZAMAN (308139)</span>
+                            </h2>
+                            <p class="text-slate-200 text-sm sm:text-base font-medium uppercase tracking-wide">
+                                Student in Bachelor of Public Management with Honours • Universiti Utara Malaysia (UUM)
+                            </p>
+                            <!-- Contact Info Pills -->
+                            <div class="flex flex-wrap justify-center md:justify-start gap-3 pt-2 text-xs sm:text-sm">
+                                <a href="tel:0146617917" class="inline-flex items-center gap-2 bg-white/10 hover:bg-gold hover:text-navy px-3.5 py-2 rounded-xl transition">
+                                    <i data-lucide="phone" class="w-4 h-4 text-gold"></i>
+                                    <span>014-6617917</span>
+                                </a>
+                                <a href="mailto:muhammadaimanhakimiaiman@gmail.com" class="inline-flex items-center gap-2 bg-white/10 hover:bg-gold hover:text-navy px-3.5 py-2 rounded-xl transition break-all">
+                                    <i data-lucide="mail" class="w-4 h-4 text-gold shrink-0"></i>
+                                    <span>muhammadaimanhakimiaiman@gmail.com</span>
+                                </a>
+                                <span class="inline-flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl">
+                                    <i data-lucide="at-sign" class="w-4 h-4 text-gold"></i>
+                                    <span>@amnhkimi._</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resume Body -->
+                <div class="p-6 sm:p-10 space-y-8">
+                    <!-- About Me -->
+                    <div>
+                        <h3 class="font-display text-lg font-bold text-navy uppercase tracking-wider border-b-2 border-gold pb-2 mb-3 flex items-center gap-2">
+                            <i data-lucide="user" class="w-5 h-5 text-gold-dark"></i>
+                            <span>About Me</span>
+                        </h3>
+                        <p class="text-sm text-charcoal leading-relaxed">
+                            I am a Bachelor of Public Management student at Universiti Utara Malaysia (UUM). I have basic knowledge of public administration, government systems and public service management. I am a responsible, friendly and adaptable person who is willing to learn new things and gain experience. I enjoy working with others and taking part in university activities and programmes. I also continue to improve my communication, confidence and computer skills to prepare myself for future career opportunities, especially in public administration and the public sector.
+                        </p>
+                    </div>
+
+                    <!-- Education -->
+                    <div>
+                        <h3 class="font-display text-lg font-bold text-navy uppercase tracking-wider border-b-2 border-gold pb-2 mb-4 flex items-center gap-2">
+                            <i data-lucide="graduation-cap" class="w-5 h-5 text-gold-dark"></i>
+                            <span>Education</span>
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-4 rounded-2xl bg-ice border border-navy/5">
+                                <div>
+                                    <p class="font-bold text-navy text-sm sm:text-base">Bachelor of Public Management with Honours</p>
+                                    <p class="text-xs sm:text-sm text-charcoal">Universiti Utara Malaysia (UUM)</p>
+                                </div>
+                                <span class="text-xs font-bold bg-navy text-gold px-3 py-1 rounded-full w-fit">2024 – 2027</span>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-4 rounded-2xl bg-ice border border-navy/5">
+                                <div>
+                                    <p class="font-bold text-navy text-sm sm:text-base">Sijil Tinggi Pelajaran Malaysia (STPM)</p>
+                                    <p class="text-xs sm:text-sm text-charcoal">SMK Kota Kuala Muda</p>
+                                </div>
+                                <span class="text-xs font-bold bg-gold-light text-navy px-3 py-1 rounded-full w-fit">2022 – 2024</span>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-4 rounded-2xl bg-ice border border-navy/5">
+                                <div>
+                                    <p class="font-bold text-navy text-sm sm:text-base">Sijil Pelajaran Malaysia (SPM)</p>
+                                    <p class="text-xs sm:text-sm text-charcoal">SMK Pekula Jaya</p>
+                                </div>
+                                <span class="text-xs font-bold bg-gold-light text-navy px-3 py-1 rounded-full w-fit">2017 – 2021</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience & University Involvement -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="font-display text-lg font-bold text-navy uppercase tracking-wider border-b-2 border-gold pb-2 mb-4 flex items-center gap-2">
+                                <i data-lucide="briefcase" class="w-5 h-5 text-gold-dark"></i>
+                                <span>Experience</span>
+                            </h3>
+                            <ul class="space-y-3 text-sm text-charcoal">
+                                <li class="p-3.5 rounded-2xl bg-ice border border-navy/5 flex items-start gap-3">
+                                    <span class="w-2 h-2 rounded-full bg-gold mt-2 shrink-0"></span>
+                                    <span><strong class="text-navy">Flextronics H1</strong> – Factory Operator</span>
+                                </li>
+                                <li class="p-3.5 rounded-2xl bg-ice border border-navy/5 flex items-start gap-3">
+                                    <span class="w-2 h-2 rounded-full bg-gold mt-2 shrink-0"></span>
+                                    <span><strong class="text-navy">Catering</strong> – Catering Assistant</span>
+                                </li>
+                                <li class="p-3.5 rounded-2xl bg-ice border border-navy/5 flex items-start gap-3">
+                                    <span class="w-2 h-2 rounded-full bg-gold mt-2 shrink-0"></span>
+                                    <span><strong class="text-navy">Factory Canteen</strong> – Beverage Preparation Assistant (Drink Maker)</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3 class="font-display text-lg font-bold text-navy uppercase tracking-wider border-b-2 border-gold pb-2 mb-4 flex items-center gap-2">
+                                <i data-lucide="users" class="w-5 h-5 text-gold-dark"></i>
+                                <span>University Involvement</span>
+                            </h3>
+                            <ul class="space-y-2.5 text-sm text-charcoal">
+                                <li class="p-3 rounded-xl bg-ice border border-navy/5 flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-dark shrink-0 mt-0.5"></i>
+                                    <span><strong>Mega SULAM SOG 2026:</strong> Empowering the Sik Community through Economic Leadership and Environmental Sustainability (2026) – <em>Deputy Director</em></span>
+                                </li>
+                                <li class="p-3 rounded-xl bg-ice border border-navy/5 flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-dark shrink-0 mt-0.5"></i>
+                                    <span><strong>SOG Leadership SULAM Programme:</strong> Exploring UUM Students' Leadership Potential (2027) – <em>Programme Director</em></span>
+                                </li>
+                                <li class="p-3 rounded-xl bg-ice border border-navy/5 flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-dark shrink-0 mt-0.5"></i>
+                                    <span><strong>Student Representative Council Secretariat (MPP), SOG</strong> – <em>Welfare Committee Member</em></span>
+                                </li>
+                                <li class="p-3 rounded-xl bg-ice border border-navy/5 flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-dark shrink-0 mt-0.5"></i>
+                                    <span><strong>Festival of Ideas (FOI) 2027</strong> – <em>Participant</em></span>
+                                </li>
+                                <li class="p-3 rounded-xl bg-ice border border-navy/5 flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-dark shrink-0 mt-0.5"></i>
+                                    <span><strong>Surviving the Transition:</strong> Managing Stress and Career Challenges (2027) – <em>Technical Committee Member</em></span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Skills & Languages -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-2">
+                        <div>
+                            <h3 class="font-display text-lg font-bold text-navy uppercase tracking-wider border-b-2 border-gold pb-2 mb-4 flex items-center gap-2">
+                                <i data-lucide="laptop" class="w-5 h-5 text-gold-dark"></i>
+                                <span>Skills</span>
+                            </h3>
+                            <div class="flex flex-wrap gap-2.5">
+                                <span class="px-4 py-2 rounded-xl bg-navy text-white text-xs sm:text-sm font-semibold">Microsoft Word</span>
+                                <span class="px-4 py-2 rounded-xl bg-navy text-white text-xs sm:text-sm font-semibold">Microsoft Excel</span>
+                                <span class="px-4 py-2 rounded-xl bg-navy text-white text-xs sm:text-sm font-semibold">Microsoft PowerPoint</span>
+                                <span class="px-4 py-2 rounded-xl bg-gold text-navy text-xs sm:text-sm font-bold">Canva</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 class="font-display text-lg font-bold text-navy uppercase tracking-wider border-b-2 border-gold pb-2 mb-4 flex items-center gap-2">
+                                <i data-lucide="languages" class="w-5 h-5 text-gold-dark"></i>
+                                <span>Languages</span>
+                            </h3>
+                            <div class="flex flex-wrap gap-2.5">
+                                <span class="px-4 py-2 rounded-xl bg-ice border border-navy/15 text-navy text-xs sm:text-sm font-semibold">Malay</span>
+                                <span class="px-4 py-2 rounded-xl bg-ice border border-navy/15 text-navy text-xs sm:text-sm font-semibold">English</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -990,14 +1168,14 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="bg-forest-dark text-slate-300 border-t border-white/10 py-10">
+    <footer class="bg-navy-dark text-slate-300 border-t border-white/10 py-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
             <div>
                 <p class="font-display font-bold text-white text-base">MUHAMMAD AIMAN HAKIMI BIN KAMARUZAMAN (308139)</p>
-                <p class="text-xs text-gold/80 mt-1">GMGMK3063 Career Management Portfolio • Universiti Utara Malaysia (UUM)</p>
+                <p class="text-xs text-gold mt-1">GMGMK3063 Career Management Portfolio • Universiti Utara Malaysia (UUM)</p>
             </div>
-            <div class="text-xs text-slate-400">
-                <p>Prepared for: <span class="text-slate-200 font-medium">Prof. Madya Dr. Abd. Rahim Bin Romle</span></p>
+            <div class="text-xs text-slate-300">
+                <p>Prepared for: <span class="text-white font-medium">Prof. Madya Dr. Abd. Rahim Bin Romle</span></p>
             </div>
         </div>
     </footer>
@@ -1018,6 +1196,20 @@
                 mobileMenu.classList.add('hidden');
             });
         });
+
+        function printResumeSection() {
+            document.body.classList.add('printing-resume');
+            let cleaned = false;
+            const cleanup = () => {
+                if (cleaned) return;
+                cleaned = true;
+                document.body.classList.remove('printing-resume');
+                window.removeEventListener('afterprint', cleanup);
+            };
+            window.addEventListener('afterprint', cleanup);
+            window.print();
+            setTimeout(cleanup, 1000);
+        }
     </script>
 </body>
 </html>
